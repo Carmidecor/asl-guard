@@ -1,0 +1,11 @@
+[Unit]
+Description=ASL Guard — Audit Timer
+After=graphical-session.target
+
+[Timer]
+OnBootSec=15min
+OnUnitActiveSec=24h
+Persistent=true
+
+[Install]
+WantedBy=timers.target

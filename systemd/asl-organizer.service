@@ -1,0 +1,14 @@
+# ============================================================
+# asl-organizer.service
+# ============================================================
+[Unit]
+Description=ASL Guard — File Organizer
+After=graphical-session.target
+PartOf=graphical-session.target
+
+[Service]
+Type=oneshot
+ExecStart=%h/.config/asl-guard/core/organizer.sh
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=asl-guard

@@ -1,0 +1,11 @@
+[Unit]
+Description=ASL Guard — Organizer Timer
+After=graphical-session.target
+
+[Timer]
+OnBootSec=2min
+OnUnitActiveSec=20min
+Persistent=true
+
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,11 @@
+[Unit]
+Description=ASL Guard — System Audit
+After=graphical-session.target
+PartOf=graphical-session.target
+
+[Service]
+Type=oneshot
+ExecStart=%h/.config/asl-guard/core/system_audit.sh
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=asl-guard
